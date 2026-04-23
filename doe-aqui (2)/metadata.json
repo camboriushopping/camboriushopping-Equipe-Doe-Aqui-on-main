@@ -1,0 +1,6 @@
+{
+  "name": "Doe Aqui",
+  "description": "Plataforma de doações com verificação de segurança e chat integrado.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
